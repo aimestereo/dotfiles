@@ -71,7 +71,7 @@
       "kitty" # GPU-accelerated terminal emulator
 
       # ai
-      "cursor"
+      # "cursor"  # seems changed to grok-bot
 
       # "aws-vpn-client" # AWS VPN client
       "tailscale-app" # Tailscale VPN client
