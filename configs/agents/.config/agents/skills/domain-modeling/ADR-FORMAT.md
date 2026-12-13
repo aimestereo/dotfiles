@@ -1,6 +1,6 @@
 # ADR Format
 
-ADRs live in `docs/adr/` and use sequential numbering: `0001-slug.md`, `0002-slug.md`, etc.
+ADRs live in `docs/adr/` and use **verbose filenames**: `adr-<kebab-topic>.md` (for example `adr-job-table-for-service-lifecycle.md`, `adr-claim-generation.md`). Do not invent numeric prefixes (`0007-…`); those were renamed away.
 
 Create the `docs/adr/` directory lazily: only when the first ADR is needed.
 
@@ -18,13 +18,15 @@ That's it. An ADR can be a single paragraph. The value is in recording *that* a 
 
 Only include these when they add genuine value. Most ADRs won't need them.
 
-- **Status** frontmatter (`proposed | accepted | deprecated | superseded by ADR-NNNN`): useful when decisions are revisited
+- **Status** (`proposed | accepted | deprecated | superseded by …`): useful when decisions are revisited
 - **Considered Options**: only when the rejected alternatives are worth remembering
 - **Consequences**: only when non-obvious downstream effects need to be called out
 
-## Numbering
+## Naming
 
-Scan `docs/adr/` for the highest existing number and increment by one.
+Pick a stable kebab slug that a reader can grep and that will not collide with a PRD (`prd-…` stays under `docs/` root; ADRs stay under `docs/adr/adr-…`).
+
+When linking from other docs, prefer the path (`./adr/adr-claim-generation.md` or `/docs/adr/adr-claim-generation.md`) over bare numbered prose.
 
 ## When to offer an ADR
 
